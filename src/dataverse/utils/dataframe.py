@@ -18,7 +18,7 @@ def to_parquet_bytes(df: pd.DataFrame) -> bytes:
 
 
 def from_parquet_bytes(data: bytes) -> pd.DataFrame:
-    return pd.read_parquet(io.BytesIO(data), engine="pyarrow")  # type: ignore[call-overload]
+    return pd.read_parquet(io.BytesIO(data), engine="pyarrow")
 
 
 def sample_for_display(df: pd.DataFrame, max_rows: int) -> pd.DataFrame:
