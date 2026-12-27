@@ -89,7 +89,9 @@ def _metric_facts(df: pd.DataFrame, name: str, dates: pd.Series | None) -> Metri
         first, second = float(series.iloc[:half].sum()), float(series.iloc[half:].sum())
         if first != 0:
             facts.growth_pct = round((second - first) / abs(first) * 100, 1)
-        best_idx, worst_idx = pd.Timestamp(series.idxmax()), pd.Timestamp(series.idxmin())
+        # str(): idxmax/idxmin are typed Hashable, which pd.Timestamp rejects
+        best_idx = pd.Timestamp(str(series.idxmax()))
+        worst_idx = pd.Timestamp(str(series.idxmin()))
         facts.best_period = str(best_idx.date())
         facts.best_period_value = round(float(series.max()), 2)
         facts.worst_period = str(worst_idx.date())
