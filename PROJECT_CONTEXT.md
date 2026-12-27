@@ -1,4 +1,4 @@
-# CLAUDE_CONTEXT.md
+# PROJECT_CONTEXT.md
 
 Condensed long-term memory for AI assistants working on this repository. Verified against the actual codebase, not the aspirational architecture doc — where they disagree, this file says so explicitly. For full detail see `README.md` (comprehensive) and `ARCHITECTURE.md` (original design doc, pre-implementation).
 

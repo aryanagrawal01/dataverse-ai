@@ -5,7 +5,7 @@
 | **Version** | 1.0 (Draft for approval) |
 | **Date** | 2026-07-17 |
 | **Status** | Awaiting approval — no application code written yet |
-| **Author** | Engineering (with Claude Code) |
+| **Author** | Aryan Agrawal |
 
 ---
 

@@ -504,4 +504,4 @@ A user's file goes in one direction through the system and is never silently ove
 
 ---
 
-*See the accompanying [CLAUDE_CONTEXT.md](CLAUDE_CONTEXT.md) for a condensed reference intended for AI assistants working on this codebase, and [ARCHITECTURE.md](ARCHITECTURE.md) for the full original design document.*
+*See the accompanying [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) for a condensed reference intended for AI assistants working on this codebase, and [ARCHITECTURE.md](ARCHITECTURE.md) for the full original design document.*

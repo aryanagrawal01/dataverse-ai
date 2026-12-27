@@ -145,4 +145,4 @@ S3 storage · chart downsampling · `st.cache_data` caching · password reset ·
 
 ---
 
-**Further reading:** [README.md](README.md) (full reference) · [ARCHITECTURE.md](ARCHITECTURE.md) (original design doc) · [CLAUDE_CONTEXT.md](CLAUDE_CONTEXT.md) (notes for AI assistants)
+**Further reading:** [README.md](README.md) (full reference) · [ARCHITECTURE.md](ARCHITECTURE.md) (original design doc) · [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) (notes for AI assistants)
