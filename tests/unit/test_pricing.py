@@ -11,6 +11,11 @@ def test_known_groq_model_priced_correctly():
     assert cost == 0.59 + 0.79
 
 
+def test_known_gemini_model_priced_correctly():
+    cost = estimate_cost_usd("gemini-flash-lite-latest", 1_000_000, 1_000_000)
+    assert cost == 0.10 + 0.40
+
+
 def test_groq_model_far_cheaper_than_openai_fallback():
     """Regression guard: an unrecognized Groq-family model must not silently
     fall back to GPT-4o-level pricing and blow through the budget cap."""

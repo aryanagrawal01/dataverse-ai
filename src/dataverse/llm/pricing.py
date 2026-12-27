@@ -13,6 +13,9 @@ _PRICES_PER_MILLION: dict[str, tuple[float, float]] = {
     # Groq (served via llm_base_url, OpenAI-compatible)
     "llama-3.3-70b-versatile": (0.59, 0.79),
     "llama-3.1-8b-instant": (0.05, 0.08),
+    # Google Gemini (served via llm_base_url's OpenAI-compat endpoint)
+    "gemini-flash-lite-latest": (0.10, 0.40),
+    "gemini-flash-latest": (0.30, 2.50),
 }
 
 _FALLBACK = (2.50, 10.00)
